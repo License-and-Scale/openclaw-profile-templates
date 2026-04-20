@@ -1,0 +1,13 @@
+# Core skills for the COO archetype.
+# Install with: openclaw skills install <name> --profile <your-profile>
+#
+# One skill per line. Lines starting with # are ignored.
+
+morning-brief
+telegram-delegate
+find-skills
+onboarding
+google-doc-report
+slack-poller
+slack-respond
+prompt-injection-guard

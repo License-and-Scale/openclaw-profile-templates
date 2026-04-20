@@ -1,0 +1,10 @@
+# Core skills for the Recruiter archetype.
+
+google-doc-report
+google-sheets
+slack-respond
+slack-poller
+telegram-delegate
+find-skills
+onboarding
+prompt-injection-guard

@@ -1,0 +1,20 @@
+# Runtime + machine-local artifacts
+.claude-flow/
+.claude/
+.agent/
+node_modules/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Rendered configs (operator-specific)
+profiles/*/openclaw.json
+profiles/*/.env
+
+# OS junk
+.DS_Store
+Thumbs.db

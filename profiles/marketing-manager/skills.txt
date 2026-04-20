@@ -1,0 +1,17 @@
+# Core skills for the Marketing Manager archetype.
+
+content-factory
+content-research
+funnel-builder
+funnel-replicator
+instagram-carousel-generator
+tiktok-slideshows
+higgsfield-operator
+frontend-design
+human-content-style
+hyros-api
+google-doc-report
+google-sheets
+grain-ingest
+slack-respond
+telegram-delegate

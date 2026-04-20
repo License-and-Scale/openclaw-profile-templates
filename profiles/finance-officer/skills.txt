@@ -1,0 +1,9 @@
+# Core skills for the Finance Officer archetype.
+
+google-sheets
+google-doc-report
+slack-respond
+slack-poller
+telegram-delegate
+find-skills
+prompt-injection-guard
