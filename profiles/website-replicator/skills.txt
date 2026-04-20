@@ -1,0 +1,8 @@
+# Core skills for the Website Replicator archetype.
+
+content-research
+google-doc-report
+slack-respond
+telegram-delegate
+find-skills
+prompt-injection-guard

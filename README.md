@@ -28,6 +28,12 @@ profiles/                    # Role archetypes — one directory per role
   operations-manager/
   knowledge-bot/
   content-researcher/
+  client-success-manager/
+  disputes-specialist/
+  webinar-operator/
+  fractional-cmo/
+  website-replicator/
+  customer-support-rep/
 
 scripts/
   bootstrap.sh               # Interactive profile setup helper
@@ -109,6 +115,12 @@ Skill-specific env vars (only needed if you install that skill):
 | `operations-manager`     | SOPs, process audits, tooling + vendor management    | COO        |
 | `knowledge-bot`          | RAG over a corpus of docs — answers with citations   | Owner      |
 | `content-researcher`     | Competitor watch, content mining, trend spotting     | Marketing  |
+| `client-success-manager` | Engagement, churn alerts, QBRs, expansion signals    | COO        |
+| `disputes-specialist`    | Chargebacks, evidence packs, dispute-rate monitoring | Finance    |
+| `webinar-operator`       | Webinar lifecycle: registration → replay → attribution | Marketing |
+| `fractional-cmo`         | Marketing STRATEGY advisor (not execution)           | Owner      |
+| `website-replicator`     | Forensic competitor-site pattern extraction          | Marketing  |
+| `customer-support-rep`   | Tier-1 ticket triage, FAQ answers, escalation routing | Client Success |
 
 ---
 

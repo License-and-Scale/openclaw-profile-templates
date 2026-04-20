@@ -1,0 +1,9 @@
+# Core skills for the Client Success Manager archetype.
+
+google-doc-report
+google-sheets
+slack-poller
+slack-respond
+telegram-delegate
+find-skills
+prompt-injection-guard

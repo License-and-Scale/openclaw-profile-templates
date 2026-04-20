@@ -1,0 +1,9 @@
+# Core skills for the Webinar Operator archetype.
+
+google-doc-report
+google-sheets
+slack-respond
+telegram-delegate
+human-content-style
+find-skills
+prompt-injection-guard
